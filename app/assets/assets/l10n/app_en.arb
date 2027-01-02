@@ -451,5 +451,17 @@
   "linkCopied": "Copied. Paste it wherever you want to send it.",
   "liveDisclosureWeb": "Jomilo reads your location to show your movement to the person you choose, while this browser tab stays open. It stops when the time ends, when you stop it, or when the tab is closed. Your location is not used for advertising.",
   "shareLocationNoticeWeb": "The person you send to sees you move until the time ends or you stop it. Keep this tab open; a hidden tab may update slowly, and closing it stops the movement.",
-  "callFromPhone": "Call this number from a phone"
+  "callFromPhone": "Call this number from a phone",
+  "policySummaryTitle": "In short",
+  "policyPoint1": "We keep your email, name, posts and photos to run the app. No advertising, and we do not sell your data.",
+  "policyPoint2": "Location is used for the map, sharing and SOS. While you share live, the phone app also reads it in the background.",
+  "policyPoint3": "Your data is kept outside Bangladesh; the main database is in Singapore.",
+  "policyPoint4": "Identity documents are asked only for role verification. Staff may keep a copy taken before approval.",
+  "policyPoint5": "For 18 and over. Fraud, harassment and unlawful content are not allowed.",
+  "policyPoint6": "We do not handle money, and SOS does not call the police by itself. You can delete your account at any time.",
+  "policyMore": "More",
+  "policyLess": "Show less",
+  "policyChangedTitle": "Privacy and terms",
+  "policyChangedBody": "Our Privacy Policy and Terms have been updated. Please read and agree to continue.",
+  "policyContinue": "Agree and continue"
 }
